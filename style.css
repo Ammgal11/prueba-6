@@ -1,0 +1,346 @@
+/* =========================================================
+   1. RESET & ESTILOS BASE
+   ========================================================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fafafa;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+/* Tamaño controlado para fotos personales */
+.foto {
+    max-width: 280px;
+    display: block;
+    margin: 10px auto;
+}
+
+/* =========================================================
+   2. NAVEGACIÓN
+   ========================================================= */
+nav {
+    background-color: #ffffff;
+    padding: 12px 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;   /* se queda arriba al hacer scroll */
+    top: 0;
+    z-index: 1000;      /* por encima del contenido */
+}
+
+/* Botón hamburguesa */
+.menu-toggle {
+    display: none; /* solo se muestra en móvil */
+    background: none;
+    border: none;
+    font-size: 1.7rem;
+    cursor: pointer;
+    color: #5a4d20;
+}
+
+/* Lista de enlaces (vista escritorio) */
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #5a4d20;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #e4c64b;
+}
+
+
+/* =========================================================
+   3. ENCABEZADOS
+   ========================================================= */
+header h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin: 20px 0;
+    color: #1d1b14;
+}
+
+h2 {
+    margin-top: 30px;
+    font-size: 1.6rem;
+    color: #1d1b14;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+/* =========================================================
+   4. BOTONES
+   ========================================================= */
+.btn {
+    display: inline-block;
+    background-color: #020d15;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    /* Animación suave */
+    transition: background-color 0.25s ease, 
+                transform 0.2s ease, 
+                box-shadow 0.25s ease;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+    background-color: #333;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+/* =========================================================
+   5. SECCIONES GENERALES
+   ========================================================= */
+main {
+    padding: 20px 30px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+/* =========================================================
+   6. HERO
+   ========================================================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 20px 0;
+}
+
+.hero-texto p {
+    max-width: 400px;
+}
+
+.hero-imagen img {
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    border-radius: 14px;
+    /* Animación suave */
+    transition: transform 0.3s ease, 
+                box-shadow 0.3s ease;
+}
+
+.hero-imagen img:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.22);
+}
+
+/* =========================================================
+   7. CARDS & PORTAFOLIO
+   ========================================================= */
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    /* Animación suave */
+    transition: transform 0.2s ease, 
+                box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.18);
+}
+
+/* =========================================================
+   7.1 LISTA DE SERVICIOS
+   ========================================================= */
+.lista-servicios {
+    padding-left: 0;
+    list-style: none;
+    margin-top: 20px;
+}
+
+.lista-servicios li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+/* =========================================================
+   8. FORMULARIO DE CONTACTO
+   ========================================================= */
+.form-contacto {
+    max-width: 500px;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #005999;
+    outline: none;
+}
+
+
+/* Mensaje general del formulario */
+.form-mensaje {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    min-height: 20px;
+}
+
+.form-mensaje--error {
+    color: #b3261e;
+}
+
+.form-mensaje--ok {
+    color: #0b7a3e;
+}
+
+/* Campo con error */
+.campo.error input,
+.campo.error textarea {
+    border-color: #b3261e !important;
+    box-shadow: 0 0 0 2px rgba(179, 38, 30, 0.2);
+}
+
+/* =========================================================
+   9. FOOTER
+   ========================================================= */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #ffffff;
+    border-top: 1px solid #eee;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* =========================================================
+   10. RESPONSIVE
+   ========================================================= */
+
+/* Tablet y móvil */
+@media (max-width: 768px) {
+    main {
+        padding: 20px 16px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .hero-imagen img {
+        max-width: 220px;
+    }
+
+    /* NAV responsive */
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu {
+        position: fixed;        /* pegado a la pantalla, no al scroll del contenido */
+        top: 56px;              /* justo debajo del nav */
+        left: 0;
+        right: 0;
+        background-color: #ffffff;
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 20px;
+        border-bottom: 1px solid #eee;
+        display: none;          /* oculto por defecto */
+        z-index: 999;           /* por encima del contenido, debajo del nav */
+    }
+
+    nav.menu-abierto .menu {
+        display: flex;          /* se muestra cuando JS añade la clase */
+    }
+}
+
+    .grid-proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    .btn {
+        display: block;
+        margin: 14px auto;
+    }
+}
+
+/* =========================================================
+   11. EFECTO SCROLL REVEAL
+   ========================================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Móvil muy pequeño */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-imagen img {
+        max-width: 180px;
+    }
+}
+

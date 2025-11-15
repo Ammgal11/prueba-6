@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav>
+  <button class="menu-toggle" aria-label="Abrir o cerrar menú">
+    ☰
+  </button>
+
+  <ul class="menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="sobre-mi.html">Sobre mí</a></li>
+    <li><a href="portafolio.html">Ver mi portafolio</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+</nav>
+
+
+  <header>
+    <h1>Contacto</h1>
+  </header>
+
+  <main>
+  <section class="reveal">
+    <h2>Cuéntame sobre tu proyecto</h2>
+    <p>Cuéntame tu idea y te responderé muy pronto para ver cómo puedo ayudarte.</p>
+
+    <!-- Mensaje general del formulario -->
+    <p id="form-mensaje" class="form-mensaje"></p>
+
+    <form class="form-contacto" 
+          action="https://formspree.io/f/mqawpkrk"
+          method="POST"
+          novalidate>
+
+      <div class="campo">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+      </div>
+
+      <div class="campo">
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="campo">
+        <label for="asunto">Asunto</label>
+        <input type="text" id="asunto" name="asunto">
+      </div>
+
+      <div class="campo">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      </div>
+
+      <div class="campo campo-check">
+        <input type="checkbox" id="acepto" required>
+        <label for="acepto">Acepto que te contacte para responder a este mensaje.</label>
+      </div>
+
+      <button type="submit" class="btn">Enviar mensaje</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 Ana María · Desarrollo Web para E-commerce</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+
+
+
+
+
